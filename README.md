@@ -1,7 +1,7 @@
 # Recuperación de resonancias magnéticas cerebrales con ResNet18 y MobileNetV4, red siamesa y normalización L2
 
 Trabajo del curso IS-481 Metodología de la Investigación Científica, Universidad Nacional de San Cristóbal de Huamanga.
-Autora Angélica Gabriela Gómez Tineo. Docente asesor Dr. José Yauri.
+Autora Angélica Gabriela Gómez Tineo. Docente asesor Dr. José Elias Yauri Vidalón.
 
 ## Qué hace
 
@@ -11,7 +11,7 @@ Un sistema de recuperación de imágenes médicas por contenido que, dada una re
 
 | Modelo | Por imagen | Por paciente |
 |---|---|---|
-| Línea base GoogLeNet | 97.34 | no evaluada |
+| Línea base GoogLeNet | 97.34 | por evaluar |
 | ResNet18 sin L2 | 89.29 | 83.21 |
 | ResNet18 con L2 | 98.10 | 93.16 |
 | MobileNetV4 sin L2 | 51.75 | 48.75 |
