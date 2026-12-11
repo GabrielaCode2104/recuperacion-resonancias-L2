@@ -1,0 +1,274 @@
+{
+  "fecha": "2026-12-04T18:46:38",
+  "modo_prueba": false,
+  "modelos": {
+    "ResNet18": "resnet18.tv_in1k",
+    "MobileNetV4": "mobilenetv4_conv_small.e2400_r224_in1k"
+  },
+  "bloques_entrenables": 2,
+  "info_modelos": {
+    "ResNet18": {
+      "bloques_totales": 8,
+      "bloques_entrenados": 2,
+      "porcentaje_bloques": 25.0,
+      "parametros_totales": 11178051,
+      "parametros_entrenables": 8395267,
+      "porcentaje_entrenable": 75.1
+    },
+    "MobileNetV4": {
+      "bloques_totales": 17,
+      "bloques_entrenados": 2,
+      "porcentaje_bloques": 11.8,
+      "parametros_totales": 2496867,
+      "parametros_entrenables": 1497987,
+      "porcentaje_entrenable": 60.0
+    }
+  },
+  "protocolo": "paciente",
+  "pliegues": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pliegues_de": "cvind.mat",
+  "fuga_por_paciente": {
+    "pacientes": 233,
+    "pacientes_en_mas_de_un_pliegue": 0,
+    "imagenes_de_prueba_con_su_paciente_en_entrenamiento": 0,
+    "porcentaje_imagenes": 0.0
+  },
+  "googlenet_de": null,
+  "entrenamiento": {
+    "optimizador": "Adam",
+    "epocas": 15,
+    "lote": 20,
+    "tasa": 0.0003,
+    "factor_capa_nueva": 10,
+    "max_imagenes_entrenamiento": null
+  },
+  "siamesa": {
+    "capas": [
+      400,
+      200,
+      2
+    ],
+    "iteraciones": 600,
+    "lote_pares": 15,
+    "tasa": 0.0001,
+    "margen": 0.2,
+    "normalizacion_l2": true
+  },
+  "clasificacion": {
+    "ResNet18": {
+      "K=1": {
+        "recall_meningioma": 95.54,
+        "recall_glioma": 95.1,
+        "recall_pituitario": 80.54,
+        "precision": 88.99,
+        "f1": 88.65,
+        "exactitud": 90.22,
+        "auc": 98.19
+      },
+      "K=2": {
+        "recall_meningioma": 70.06,
+        "recall_glioma": 94.67,
+        "recall_pituitario": 91.38,
+        "precision": 87.72,
+        "f1": 86.25,
+        "exactitud": 87.78,
+        "auc": 97.51
+      },
+      "K=3": {
+        "recall_meningioma": 87.05,
+        "recall_glioma": 86.15,
+        "recall_pituitario": 95.05,
+        "precision": 88.55,
+        "f1": 88.77,
+        "exactitud": 89.51,
+        "auc": 97.83
+      },
+      "K=4": {
+        "recall_meningioma": 81.45,
+        "recall_glioma": 97.54,
+        "recall_pituitario": 94.41,
+        "precision": 92.32,
+        "f1": 91.7,
+        "exactitud": 93.47,
+        "auc": 99.0
+      },
+      "K=5": {
+        "recall_meningioma": 65.66,
+        "recall_glioma": 89.2,
+        "recall_pituitario": 100.0,
+        "precision": 85.3,
+        "f1": 84.46,
+        "exactitud": 86.31,
+        "auc": 94.0
+      },
+      "Media": {
+        "recall_meningioma": 79.95,
+        "recall_glioma": 92.53,
+        "recall_pituitario": 92.28,
+        "precision": 88.58,
+        "f1": 87.97,
+        "exactitud": 89.46,
+        "auc": 97.31
+      },
+      "Desv. est.": {
+        "recall_meningioma": 12.22,
+        "recall_glioma": 4.69,
+        "recall_pituitario": 7.25,
+        "precision": 2.53,
+        "f1": 2.75,
+        "exactitud": 2.71,
+        "auc": 1.93
+      }
+    },
+    "MobileNetV4": {
+      "K=1": {
+        "recall_meningioma": 86.61,
+        "recall_glioma": 97.14,
+        "recall_pituitario": 72.43,
+        "precision": 86.34,
+        "f1": 84.82,
+        "exactitud": 86.53,
+        "auc": 97.5
+      },
+      "K=2": {
+        "recall_meningioma": 86.23,
+        "recall_glioma": 88.46,
+        "recall_pituitario": 86.21,
+        "precision": 87.32,
+        "f1": 86.92,
+        "exactitud": 87.33,
+        "auc": 95.75
+      },
+      "K=3": {
+        "recall_meningioma": 69.06,
+        "recall_glioma": 89.18,
+        "recall_pituitario": 97.52,
+        "precision": 86.32,
+        "f1": 85.67,
+        "exactitud": 87.24,
+        "auc": 97.43
+      },
+      "K=4": {
+        "recall_meningioma": 83.87,
+        "recall_glioma": 92.0,
+        "recall_pituitario": 95.53,
+        "precision": 89.5,
+        "f1": 89.92,
+        "exactitud": 91.4,
+        "auc": 98.56
+      },
+      "K=5": {
+        "recall_meningioma": 80.12,
+        "recall_glioma": 85.71,
+        "recall_pituitario": 92.11,
+        "precision": 84.86,
+        "f1": 85.21,
+        "exactitud": 86.16,
+        "auc": 95.56
+      },
+      "Media": {
+        "recall_meningioma": 81.18,
+        "recall_glioma": 90.5,
+        "recall_pituitario": 88.76,
+        "precision": 86.87,
+        "f1": 86.5,
+        "exactitud": 87.73,
+        "auc": 96.96
+      },
+      "Desv. est.": {
+        "recall_meningioma": 7.25,
+        "recall_glioma": 4.34,
+        "recall_pituitario": 10.09,
+        "precision": 1.71,
+        "f1": 2.07,
+        "exactitud": 2.11,
+        "auc": 1.27
+      }
+    }
+  },
+  "recuperacion": {
+    "ResNet18": {
+      "mAP": [
+        86.18834161436085,
+        94.84039538581779,
+        95.90036169530393,
+        93.16288709522726
+      ],
+      "P10": [
+        82.47175141242938,
+        91.83029453015428,
+        94.20430107526882,
+        90.38838120104438
+      ],
+      "mAP_pliegues": [
+        95.04799517922277,
+        91.25074711034887,
+        93.5249485340094,
+        95.40511857672661,
+        91.08107365019129
+      ],
+      "P10_pliegues": [
+        93.00738007380073,
+        88.2179675994109,
+        90.17482517482517,
+        93.67834394904459,
+        87.44945567651634
+      ]
+    },
+    "MobileNetV4": {
+      "mAP": [
+        83.34781853706782,
+        94.01004325175865,
+        94.67855103494314,
+        91.749226391563
+      ],
+      "P10": [
+        78.33333333333333,
+        91.85133239831697,
+        93.80645161290323,
+        89.32114882506528
+      ],
+      "mAP_pliegues": [
+        94.17398597708892,
+        89.24398265104038,
+        92.98071803564159,
+        93.76180427830424,
+        89.28970644004404
+      ],
+      "P10_pliegues": [
+        93.00738007380073,
+        85.94992636229749,
+        90.13986013986013,
+        92.45222929936305,
+        85.98755832037325
+      ]
+    }
+  },
+  "ms_por_imagen": {
+    "ResNet18": 24.175654687496717,
+    "MobileNetV4": 4.861134375005349
+  },
+  "minutos_entrenamiento": {
+    "ResNet18": 159.7033063093821,
+    "MobileNetV4": 31.582620553175605
+  },
+  "minutos_totales": 2.0,
+  "dispositivo": "cpu",
+  "equipo": {
+    "procesador": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "sistema": "Windows-10-10.0.26300-SP0"
+  },
+  "versiones": {
+    "python": "3.11.17",
+    "torch": "2.14.1+cpu",
+    "timm": "1.0.31",
+    "torchvision": "0.29.1+cpu",
+    "sklearn": "1.9.1"
+  }
+}

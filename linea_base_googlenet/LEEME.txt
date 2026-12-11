@@ -1,0 +1,86 @@
+REPRODUCCION DE: Deepak S., Ameer P.M. (2020). Retrieval of brain MRI with tumor
+using contrastive loss based similarity on GoogLeNet encodings.
+Computers in Biology and Medicine, 125, 103993.
+
+=====================================================================
+CONTENIDO DE ESTA CARPETA
+=====================================================================
+run_v1_fiel_codigo.m    Version 1: reproduce el codigo publicado (con las
+                        correcciones minimas para que funcione).
+run_v2_fiel_articulo.m  Version 2: sigue lo que dice el articulo (Tabla 5),
+                        una GoogLeNet por pliegue, sin fuga de datos.
+preprocesar_dataset.m   Convierte los .mat de Figshare a .jpg 224x224x3.
+googlenet.mat           GoogLeNet modificada que publicaron los autores.
+label.mat               Etiquetas 1=meningioma, 2=glioma, 3=pituitario.
+cvind.mat               Pliegues por paciente que trae Figshare.
+getSiameseBatch.m, modelGradients.m   Funciones originales de los autores.
+Demas .m                Funciones auxiliares (pliegues, SNN, metricas,
+                        figuras, resumen).
+codigo_original_autores/  Copia intacta del codigo de Figshare (referencia).
+
+=====================================================================
+REQUISITOS (MATLAB R2020a o posterior)
+=====================================================================
+- Deep Learning Toolbox
+- Statistics and Machine Learning Toolbox (cvpartition, pca, gscatter)
+- Image Processing Toolbox (imresize)
+- Parallel Computing Toolbox (opcional, solo si hay GPU NVIDIA)
+Ya NO hacen falta natsortfiles ni el Bioinformatics Toolbox.
+
+=====================================================================
+PASOS
+=====================================================================
+1. Crear dentro de esta carpeta una subcarpeta llamada  datos_mat  y
+   descomprimir ahi los 4 .zip de Figshare (deben quedar 1.mat ... 3064.mat
+   directamente dentro de datos_mat).
+
+2. Abrir MATLAB, ir a esta carpeta (Current Folder) y ejecutar en la
+   ventana de comandos:
+       preprocesar_dataset('datos_mat','DATASET')
+   Crea la carpeta DATASET con 1.jpg ... 3064.jpg (unos minutos).
+
+3. Ejecutar:
+       run_v1_fiel_codigo
+   Entrena 1 GoogLeNet (10 epocas) y 10 redes siamesas.
+   Resultados en resultados_v1_semilla1.txt y figuras v1_*.png
+
+4. Ejecutar:
+       run_v2_fiel_articulo
+   Entrena 5 GoogLeNet (15 epocas cada una) y 5 redes siamesas. Es la
+   parte mas larga: conviene dejarla corriendo de noche y con la laptop
+   conectada a la corriente. Si se interrumpe, se vuelve a ejecutar y
+   continua desde el ultimo pliegue terminado.
+   Resultados en resultados_v2_imagen_semilla1.txt y figuras v2_*.png
+
+5. (Opcional) Para una evaluacion por paciente, en run_v2_fiel_articulo.m
+   cambiar  modo = 'imagen';  por  modo = 'paciente';  y ejecutar de nuevo.
+   (Opcional) Para medir variabilidad, cambiar  semilla = 1;  por 2, 3...
+
+=====================================================================
+REGISTRO DE RESULTADOS (BITACORA)
+=====================================================================
+- Cada ejecucion crea una carpeta NUEVA:
+    resultados\v1_imagen_semilla1_AAAAMMDD_HHMMSS\
+    resultados\v2_imagen_semilla1_AAAAMMDD_HHMMSS\
+  con: registro_consola.txt (todo lo impreso), script_usado_*.m (copia
+  exacta del script), resultados.mat, curvas de GoogLeNet y figuras 2-D de
+  cada pliegue. Nunca se sobrescribe una corrida anterior.
+- bitacora_experimentos.csv (se abre en Excel): una fila por corrida con
+  fecha, version, particion, semilla, mAP y Prec@10 por clase y global,
+  exactitud de GoogLeNet, minutos y carpeta. Solo se agregan filas.
+- cache\ guarda las GoogLeNet ya entrenadas para no repetir horas de
+  calculo; el registro indica cuando una red fue reutilizada y su fecha.
+- La variable  nota = '';  al inicio de cada script permite escribir un
+  comentario que queda en la bitacora.
+
+=====================================================================
+VALORES DEL ARTICULO PARA COMPARAR (Tabla 6, en %)
+=====================================================================
+             Meningioma  Glioma  Pituitario  Global
+mAP             93.8      98.8     98.7       97.6
+Prec@10         93.5      98.1     98.4       97.3
+
+Nota: aunque se fije la semilla, no es posible obtener exactamente los
+mismos decimales del articulo, porque los autores no fijaron semilla y su
+particion en pliegues fue aleatoria. Si se usa GPU, tambien hay pequenas
+variaciones entre ejecuciones.

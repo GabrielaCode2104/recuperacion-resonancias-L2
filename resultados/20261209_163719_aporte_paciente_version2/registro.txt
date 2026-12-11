@@ -1,0 +1,72 @@
+[16:37:19] Inicio: 09/12/2026 16:37:19
+[16:37:19] Modo prueba: False | Protocolo de pliegues: paciente | Normalizacion L2 antes de la siamesa: False | Resultados en: D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261209_163719_aporte_paciente_version2
+[16:37:20] Protocolo: paciente | Pliegues tomados de: cvind.mat
+[16:37:20] Pliegue K=1: 542 imagenes de prueba (M=112, G=245, P=185)
+[16:37:20] Pliegue K=2: 679 imagenes de prueba (M=167, G=338, P=174)
+[16:37:20] Pliegue K=3: 572 imagenes de prueba (M=139, G=231, P=202)
+[16:37:20] Pliegue K=4: 628 imagenes de prueba (M=124, G=325, P=179)
+[16:37:20] Pliegue K=5: 643 imagenes de prueba (M=166, G=287, P=190)
+[16:37:20] Fuga por paciente con el protocolo 'paciente': 0 de 233 pacientes aparecen en mas de un pliegue; 0 de 3064 imagenes de prueba (0.0 %) tienen otro corte de su paciente en el entrenamiento
+[16:37:23] Imagenes cargadas: (3064, 224, 224, 3) en 3 s
+[16:37:23] Dispositivo: cpu | hilos: 4
+[16:37:24] ResNet18 K=1: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K1.pt (entrenado el 04/12/2026 11:06)
+[16:37:24] ResNet18 K=2: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K2.pt (entrenado el 04/12/2026 11:33)
+[16:37:24] ResNet18 K=3: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K3.pt (entrenado el 04/12/2026 12:01)
+[16:37:24] ResNet18 K=4: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K4.pt (entrenado el 04/12/2026 12:40)
+[16:37:24] ResNet18 K=5: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K5.pt (entrenado el 04/12/2026 13:27)
+[16:37:24] MobileNetV4 K=1: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K1.pt (entrenado el 04/12/2026 13:37)
+[16:37:24] MobileNetV4 K=2: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K2.pt (entrenado el 04/12/2026 13:44)
+[16:37:25] MobileNetV4 K=3: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K3.pt (entrenado el 04/12/2026 13:50)
+[16:37:25] MobileNetV4 K=4: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K4.pt (entrenado el 04/12/2026 13:55)
+[16:37:25] MobileNetV4 K=5: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K5.pt (entrenado el 04/12/2026 14:14)
+[16:37:26] Guardado historial_entrenamiento_ResNet18.csv
+[16:37:26] Guardado historial_entrenamiento_MobileNetV4.csv
+[16:37:26] 
+TABLA DE CLASIFICACION, ResNet18 (%)
+[16:37:26] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[16:37:26] K=1          95.54    95.10    80.54    88.99    88.65    90.22    98.19 
+[16:37:26] K=2          70.06    94.67    91.38    87.72    86.25    87.78    97.51 
+[16:37:26] K=3          87.05    86.15    95.05    88.55    88.77    89.51    97.83 
+[16:37:26] K=4          81.45    97.54    94.41    92.32    91.70    93.47    99.00 
+[16:37:26] K=5          65.66    89.20   100.00    85.30    84.46    86.31    94.00 
+[16:37:26] Media        79.95    92.53    92.28    88.58    87.97    89.46    97.31 
+[16:37:26] Desv. est.   12.22     4.69     7.25     2.53     2.75     2.71     1.93 
+[16:37:26] 
+TABLA DE CLASIFICACION, MobileNetV4 (%)
+[16:37:26] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[16:37:26] K=1          86.61    97.14    72.43    86.34    84.82    86.53    97.50 
+[16:37:26] K=2          86.23    88.46    86.21    87.32    86.92    87.33    95.75 
+[16:37:26] K=3          69.06    89.18    97.52    86.32    85.67    87.24    97.43 
+[16:37:26] K=4          83.87    92.00    95.53    89.50    89.92    91.40    98.56 
+[16:37:26] K=5          80.12    85.71    92.11    84.86    85.21    86.16    95.56 
+[16:37:26] Media        81.18    90.50    88.76    86.87    86.50    87.73    96.96 
+[16:37:26] Desv. est.    7.25     4.34    10.09     1.71     2.07     2.11     1.27 
+[16:37:34] ResNet18 K=1: Prec@10 86.77 %, mAP 82.60 %
+[16:37:36] ResNet18 K=2: Prec@10 84.54 %, mAP 76.49 %
+[16:37:38] ResNet18 K=3: Prec@10 85.37 %, mAP 85.89 %
+[16:37:40] ResNet18 K=4: Prec@10 86.64 %, mAP 82.35 %
+[16:37:42] ResNet18 K=5: Prec@10 86.67 %, mAP 89.27 %
+[16:37:45] MobileNetV4 K=1: Prec@10 55.09 %, mAP 52.75 %
+[16:37:48] MobileNetV4 K=2: Prec@10 48.28 %, mAP 46.02 %
+[16:37:51] MobileNetV4 K=3: Prec@10 53.97 %, mAP 50.62 %
+[16:37:54] MobileNetV4 K=4: Prec@10 52.58 %, mAP 48.00 %
+[16:37:57] MobileNetV4 K=5: Prec@10 50.64 %, mAP 47.35 %
+[16:37:57] 
+RECUPERACION, ResNet18 (como la Tabla 6 del articulo)
+[16:37:57] mAP     Men 81.37 | Gli 83.14 | Pit 84.72 | Global 83.21
+[16:37:57] Prec@10 Men 77.75 | Gli 88.24 | Pit 88.73 | Global 85.97
+[16:37:57] 
+RECUPERACION, MobileNetV4 (como la Tabla 6 del articulo)
+[16:37:57] mAP     Men 34.32 | Gli 53.10 | Pit 53.08 | Global 48.75
+[16:37:57] Prec@10 Men 27.13 | Gli 62.41 | Pit 54.71 | Global 51.92
+[16:37:57] Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+[16:37:57] Guardados recuperacion_por_consulta_ResNet18.csv, siamesas_ResNet18.pt y espacio2d_ResNet18.npz
+[16:37:57] Guardados recuperacion_por_consulta_MobileNetV4.csv, siamesas_MobileNetV4.pt y espacio2d_MobileNetV4.npz
+[16:38:03] Protocolo por paciente: no se incluye GoogLeNet de MATLAB porque se entreno con pliegues por imagen y no es comparable. Compara ResNet18 y MobileNetV4 entre si y con la corrida por imagen.
+[16:38:04] ResNet18: 11.18 M parametros, 24.18 ms por imagen, 159.7 min de entrenamiento en total
+[16:38:04] MobileNetV4: 2.50 M parametros, 4.86 ms por imagen, 31.6 min de entrenamiento en total
+[16:38:04] Copia del codigo guardada.
+[16:38:04] Fila(s) agregada(s) a D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/bitacora_python.csv
+[16:38:04] Fin: 09/12/2026 16:38:04 | todo guardado en D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261209_163719_aporte_paciente_version2
+[16:39:27] Demo ResNet18: imagen 38.jpg (real: Meningioma, prueba en K=5) -> predicha Pituitario con 100.0 %
+[16:39:27] Demo MobileNetV4: imagen 38.jpg (real: Meningioma, prueba en K=5) -> predicha Pituitario con 100.0 %

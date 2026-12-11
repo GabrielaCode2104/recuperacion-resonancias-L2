@@ -1,0 +1,5 @@
+fecha,version,particion,semilla,mAP_meningioma,mAP_glioma,mAP_pituitario,mAP_global,P10_meningioma,P10_glioma,P10_pituitario,P10_global,mAP_media_pliegues,mAP_DE_pliegues,exactitud_googlenet,minutos_totales,carpeta,nota
+2026-12-02 13:16:30,V1 fiel al codigo,imagen,1,98.7,99.55,99.7,99.4,96.23,98.36,99.34,98.17,99.4,0.93,98.04,75.4,resultados\v1_imagen_semilla1_20261202_120103,
+2026-12-02 22:41:03,V2 fiel al articulo - SNN,imagen,1,93.2,98.9,98.1,97.34,92.64,98.86,98,97.16,97.34,1.03,96.64,539.7,resultados\v2_imagen_semilla1_20261202_134118,
+2026-12-02 22:41:04,V2 referencia - 1024-D sin reduccion,imagen,1,85.32,94.02,97.15,92.96,93.06,98.3,98.8,97.24,92.96,2.45,96.64,539.7,resultados\v2_imagen_semilla1_20261202_134118,
+2026-12-02 22:41:04,V2 referencia - PCA 2-D,imagen,1,87.23,94.39,98.01,93.83,93.28,98.17,98.52,97.14,93.83,2.43,96.64,539.7,resultados\v2_imagen_semilla1_20261202_134118,

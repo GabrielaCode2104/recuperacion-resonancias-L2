@@ -1,0 +1,72 @@
+[18:44:40] Inicio: 04/12/2026 18:44:40
+[18:44:40] Modo prueba: False | Protocolo de pliegues: paciente | Normalizacion L2 antes de la siamesa: True | Resultados en: D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261204_184440_aporte_paciente_version2_L2
+[18:44:40] Protocolo: paciente | Pliegues tomados de: cvind.mat
+[18:44:40] Pliegue K=1: 542 imagenes de prueba (M=112, G=245, P=185)
+[18:44:40] Pliegue K=2: 679 imagenes de prueba (M=167, G=338, P=174)
+[18:44:40] Pliegue K=3: 572 imagenes de prueba (M=139, G=231, P=202)
+[18:44:40] Pliegue K=4: 628 imagenes de prueba (M=124, G=325, P=179)
+[18:44:40] Pliegue K=5: 643 imagenes de prueba (M=166, G=287, P=190)
+[18:44:40] Fuga por paciente con el protocolo 'paciente': 0 de 233 pacientes aparecen en mas de un pliegue; 0 de 3064 imagenes de prueba (0.0 %) tienen otro corte de su paciente en el entrenamiento
+[18:45:11] Imagenes cargadas: (3064, 224, 224, 3) en 31 s
+[18:45:13] Dispositivo: cpu | hilos: 4
+[18:45:13] ResNet18 K=1: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K1.pt (entrenado el 04/12/2026 11:06)
+[18:45:13] ResNet18 K=2: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K2.pt (entrenado el 04/12/2026 11:33)
+[18:45:13] ResNet18 K=3: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K3.pt (entrenado el 04/12/2026 12:01)
+[18:45:14] ResNet18 K=4: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K4.pt (entrenado el 04/12/2026 12:40)
+[18:45:14] ResNet18 K=5: REUTILIZADO de ResNet18_paciente_bloques2_ep15_K5.pt (entrenado el 04/12/2026 13:27)
+[18:45:14] MobileNetV4 K=1: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K1.pt (entrenado el 04/12/2026 13:37)
+[18:45:14] MobileNetV4 K=2: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K2.pt (entrenado el 04/12/2026 13:44)
+[18:45:14] MobileNetV4 K=3: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K3.pt (entrenado el 04/12/2026 13:50)
+[18:45:15] MobileNetV4 K=4: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K4.pt (entrenado el 04/12/2026 13:55)
+[18:45:15] MobileNetV4 K=5: REUTILIZADO de MobileNetV4_paciente_bloques2_ep15_K5.pt (entrenado el 04/12/2026 14:14)
+[18:45:19] Guardado historial_entrenamiento_ResNet18.csv
+[18:45:19] Guardado historial_entrenamiento_MobileNetV4.csv
+[18:45:19] 
+TABLA DE CLASIFICACION, ResNet18 (%)
+[18:45:19] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[18:45:19] K=1          95.54    95.10    80.54    88.99    88.65    90.22    98.19 
+[18:45:19] K=2          70.06    94.67    91.38    87.72    86.25    87.78    97.51 
+[18:45:19] K=3          87.05    86.15    95.05    88.55    88.77    89.51    97.83 
+[18:45:19] K=4          81.45    97.54    94.41    92.32    91.70    93.47    99.00 
+[18:45:19] K=5          65.66    89.20   100.00    85.30    84.46    86.31    94.00 
+[18:45:19] Media        79.95    92.53    92.28    88.58    87.97    89.46    97.31 
+[18:45:19] Desv. est.   12.22     4.69     7.25     2.53     2.75     2.71     1.93 
+[18:45:20] 
+TABLA DE CLASIFICACION, MobileNetV4 (%)
+[18:45:20] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[18:45:20] K=1          86.61    97.14    72.43    86.34    84.82    86.53    97.50 
+[18:45:20] K=2          86.23    88.46    86.21    87.32    86.92    87.33    95.75 
+[18:45:20] K=3          69.06    89.18    97.52    86.32    85.67    87.24    97.43 
+[18:45:20] K=4          83.87    92.00    95.53    89.50    89.92    91.40    98.56 
+[18:45:20] K=5          80.12    85.71    92.11    84.86    85.21    86.16    95.56 
+[18:45:20] Media        81.18    90.50    88.76    86.87    86.50    87.73    96.96 
+[18:45:20] Desv. est.    7.25     4.34    10.09     1.71     2.07     2.11     1.27 
+[18:45:35] ResNet18 K=1: Prec@10 93.01 %, mAP 95.05 %
+[18:45:39] ResNet18 K=2: Prec@10 88.22 %, mAP 91.25 %
+[18:45:44] ResNet18 K=3: Prec@10 90.17 %, mAP 93.52 %
+[18:45:49] ResNet18 K=4: Prec@10 93.68 %, mAP 95.41 %
+[18:45:53] ResNet18 K=5: Prec@10 87.45 %, mAP 91.08 %
+[18:45:59] MobileNetV4 K=1: Prec@10 93.01 %, mAP 94.17 %
+[18:46:04] MobileNetV4 K=2: Prec@10 85.95 %, mAP 89.24 %
+[18:46:10] MobileNetV4 K=3: Prec@10 90.14 %, mAP 92.98 %
+[18:46:16] MobileNetV4 K=4: Prec@10 92.45 %, mAP 93.76 %
+[18:46:21] MobileNetV4 K=5: Prec@10 85.99 %, mAP 89.29 %
+[18:46:21] 
+RECUPERACION, ResNet18 (como la Tabla 6 del articulo)
+[18:46:21] mAP     Men 86.19 | Gli 94.84 | Pit 95.90 | Global 93.16
+[18:46:21] Prec@10 Men 82.47 | Gli 91.83 | Pit 94.20 | Global 90.39
+[18:46:21] 
+RECUPERACION, MobileNetV4 (como la Tabla 6 del articulo)
+[18:46:21] mAP     Men 83.35 | Gli 94.01 | Pit 94.68 | Global 91.75
+[18:46:21] Prec@10 Men 78.33 | Gli 91.85 | Pit 93.81 | Global 89.32
+[18:46:21] Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+[18:46:22] Guardados recuperacion_por_consulta_ResNet18.csv, siamesas_ResNet18.pt y espacio2d_ResNet18.npz
+[18:46:22] Guardados recuperacion_por_consulta_MobileNetV4.csv, siamesas_MobileNetV4.pt y espacio2d_MobileNetV4.npz
+[18:46:36] Protocolo por paciente: no se incluye GoogLeNet de MATLAB porque se entreno con pliegues por imagen y no es comparable. Compara ResNet18 y MobileNetV4 entre si y con la corrida por imagen.
+[18:46:38] ResNet18: 11.18 M parametros, 24.18 ms por imagen, 159.7 min de entrenamiento en total
+[18:46:38] MobileNetV4: 2.50 M parametros, 4.86 ms por imagen, 31.6 min de entrenamiento en total
+[18:46:38] Copia del codigo guardada.
+[18:46:38] Fila(s) agregada(s) a D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/bitacora_python.csv
+[18:46:38] Fin: 04/12/2026 18:46:38 | todo guardado en D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261204_184440_aporte_paciente_version2_L2
+[18:47:36] Demo ResNet18: imagen 12.jpg (real: Meningioma, prueba en K=4) -> predicha Meningioma con 100.0 %
+[18:47:36] Demo MobileNetV4: imagen 12.jpg (real: Meningioma, prueba en K=4) -> predicha Meningioma con 100.0 %

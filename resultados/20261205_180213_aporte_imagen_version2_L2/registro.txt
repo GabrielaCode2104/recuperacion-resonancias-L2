@@ -1,0 +1,72 @@
+[18:02:13] Inicio: 05/12/2026 18:02:13
+[18:02:13] Modo prueba: False | Protocolo de pliegues: imagen | Normalizacion L2 antes de la siamesa: True | Resultados en: D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261205_180213_aporte_imagen_version2_L2
+[18:02:13] Protocolo: imagen | Pliegues tomados de: resultados\v1_imagen_semilla1_20261202_120103\resultados.mat
+[18:02:13] Pliegue K=1: 612 imagenes de prueba (M=141, G=285, P=186)
+[18:02:13] Pliegue K=2: 613 imagenes de prueba (M=142, G=285, P=186)
+[18:02:13] Pliegue K=3: 613 imagenes de prueba (M=142, G=285, P=186)
+[18:02:13] Pliegue K=4: 613 imagenes de prueba (M=142, G=285, P=186)
+[18:02:13] Pliegue K=5: 613 imagenes de prueba (M=141, G=286, P=186)
+[18:02:13] Fuga por paciente con el protocolo 'imagen': 225 de 233 pacientes aparecen en mas de un pliegue; 3055 de 3064 imagenes de prueba (99.71 %) tienen otro corte de su paciente en el entrenamiento
+[18:02:15] Imagenes cargadas: (3064, 224, 224, 3) en 3 s
+[18:02:16] Dispositivo: cpu | hilos: 4
+[18:02:16] ResNet18 K=1: REUTILIZADO de ResNet18_imagen_bloques2_ep15_K1.pt (entrenado el 05/12/2026 15:21)
+[18:02:16] ResNet18 K=2: REUTILIZADO de ResNet18_imagen_bloques2_ep15_K2.pt (entrenado el 05/12/2026 15:45)
+[18:02:17] ResNet18 K=3: REUTILIZADO de ResNet18_imagen_bloques2_ep15_K3.pt (entrenado el 05/12/2026 16:14)
+[18:02:17] ResNet18 K=4: REUTILIZADO de ResNet18_imagen_bloques2_ep15_K4.pt (entrenado el 05/12/2026 16:58)
+[18:02:17] ResNet18 K=5: REUTILIZADO de ResNet18_imagen_bloques2_ep15_K5.pt (entrenado el 05/12/2026 17:25)
+[18:02:17] MobileNetV4 K=1: REUTILIZADO de MobileNetV4_imagen_bloques2_ep15_K1.pt (entrenado el 05/12/2026 17:30)
+[18:02:17] MobileNetV4 K=2: REUTILIZADO de MobileNetV4_imagen_bloques2_ep15_K2.pt (entrenado el 05/12/2026 17:36)
+[18:02:17] MobileNetV4 K=3: REUTILIZADO de MobileNetV4_imagen_bloques2_ep15_K3.pt (entrenado el 05/12/2026 17:41)
+[18:02:17] MobileNetV4 K=4: REUTILIZADO de MobileNetV4_imagen_bloques2_ep15_K4.pt (entrenado el 05/12/2026 17:47)
+[18:02:17] MobileNetV4 K=5: REUTILIZADO de MobileNetV4_imagen_bloques2_ep15_K5.pt (entrenado el 05/12/2026 17:53)
+[18:02:19] Guardado historial_entrenamiento_ResNet18.csv
+[18:02:19] Guardado historial_entrenamiento_MobileNetV4.csv
+[18:02:19] 
+TABLA DE CLASIFICACION, ResNet18 (%)
+[18:02:19] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[18:02:19] K=1          85.11    98.25    95.70    94.77    93.80    94.44    99.45 
+[18:02:19] K=2          90.14    97.54    98.39    95.71    95.52    96.08    99.66 
+[18:02:19] K=3          92.96    98.25   100.00    97.38    97.21    97.55    99.90 
+[18:02:19] K=4          82.39    98.60   100.00    95.50    94.28    95.27    99.79 
+[18:02:19] K=5          92.91    97.90    99.46    96.90    96.83    97.23    99.72 
+[18:02:19] Media        88.70    98.11    98.71    96.05    95.53    96.12    99.70 
+[18:02:19] Desv. est.    4.76     0.40     1.81     1.07     1.50     1.30     0.17 
+[18:02:19] 
+TABLA DE CLASIFICACION, MobileNetV4 (%)
+[18:02:19] Pliegue     Rec.Men  Rec.Gli  Rec.Pit  Precis.  F1       Exact.   AUC
+[18:02:19] K=1          84.40    95.09    96.77    92.28    92.17    93.14    99.13 
+[18:02:19] K=2          88.73    94.74    96.77    92.97    93.18    93.96    99.01 
+[18:02:19] K=3          92.96    89.47    97.31    91.29    92.02    92.66    99.08 
+[18:02:19] K=4          77.46    97.89    97.85    93.39    91.99    93.15    99.30 
+[18:02:19] K=5          89.36    97.20    99.46    95.75    95.52    96.08    99.50 
+[18:02:19] Media        86.58    94.88    97.63    93.14    92.98    93.80    99.20 
+[18:02:19] Desv. est.    5.94     3.31     1.11     1.66     1.50     1.36     0.20 
+[18:02:26] ResNet18 K=1: Prec@10 96.47 %, mAP 97.59 %
+[18:02:27] ResNet18 K=2: Prec@10 96.61 %, mAP 97.71 %
+[18:02:29] ResNet18 K=3: Prec@10 97.86 %, mAP 98.54 %
+[18:02:31] ResNet18 K=4: Prec@10 97.57 %, mAP 98.41 %
+[18:02:32] ResNet18 K=5: Prec@10 97.52 %, mAP 98.23 %
+[18:02:35] MobileNetV4 K=1: Prec@10 94.02 %, mAP 95.17 %
+[18:02:38] MobileNetV4 K=2: Prec@10 94.80 %, mAP 96.00 %
+[18:02:40] MobileNetV4 K=3: Prec@10 95.32 %, mAP 96.30 %
+[18:02:43] MobileNetV4 K=4: Prec@10 94.76 %, mAP 95.53 %
+[18:02:46] MobileNetV4 K=5: Prec@10 95.82 %, mAP 96.73 %
+[18:02:46] 
+RECUPERACION, ResNet18 (como la Tabla 6 del articulo)
+[18:02:46] mAP     Men 96.04 | Gli 98.54 | Pit 98.98 | Global 98.10
+[18:02:46] Prec@10 Men 94.83 | Gli 97.57 | Pit 98.46 | Global 97.21
+[18:02:46] 
+RECUPERACION, MobileNetV4 (como la Tabla 6 del articulo)
+[18:02:46] mAP     Men 89.59 | Gli 97.39 | Pit 98.56 | Global 95.95
+[18:02:46] Prec@10 Men 87.18 | Gli 96.63 | Pit 98.27 | Global 94.94
+[18:02:46] Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+[18:02:46] Guardados recuperacion_por_consulta_ResNet18.csv, siamesas_ResNet18.pt y espacio2d_ResNet18.npz
+[18:02:46] Guardados recuperacion_por_consulta_MobileNetV4.csv, siamesas_MobileNetV4.pt y espacio2d_MobileNetV4.npz
+[18:02:51] GoogLeNet tomada de la reproduccion V2: resultados\v2_imagen_semilla1_20261202_134118\resultados.mat
+[18:02:52] ResNet18: 11.18 M parametros, 21.56 ms por imagen, 139.7 min de entrenamiento en total
+[18:02:52] MobileNetV4: 2.50 M parametros, 5.24 ms por imagen, 26.8 min de entrenamiento en total
+[18:02:52] Copia del codigo guardada.
+[18:02:52] Fila(s) agregada(s) a D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/bitacora_python.csv
+[18:02:52] Fin: 05/12/2026 18:02:52 | todo guardado en D:/CURSOS UNIVERSIDAD/CURSOS 2026 II/Metodologia de la Investigacion Cientifica/EXPERIMENTO 2/experimento_propio/resultados_python/20261205_180213_aporte_imagen_version2_L2
+[18:03:35] Demo ResNet18: imagen 1.jpg (real: Meningioma, prueba en K=1) -> predicha Meningioma con 73.8 %
+[18:03:36] Demo MobileNetV4: imagen 1.jpg (real: Meningioma, prueba en K=1) -> predicha Meningioma con 84.4 %

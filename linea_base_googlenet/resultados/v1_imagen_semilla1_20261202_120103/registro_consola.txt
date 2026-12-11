@@ -1,0 +1,107 @@
+==============================================================
+Corrida:            v1_imagen_semilla1
+Inicio:             02/12/2026 12:01:03
+Carpeta resultados: resultados\v1_imagen_semilla1_20261202_120103
+MATLAB:             26.2.0.3433840 (R2026b) Update 1
+Sistema:            PCWIN64
+Procesador:         11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+RAM (GB):           7.7
+==============================================================
+VERSION 1 (fiel al codigo) - semilla 1
+Pliegue 1:  612 imagenes de consulta (M=141, G=285, P=186)
+Pliegue 2:  613 imagenes de consulta (M=142, G=285, P=186)
+Pliegue 3:  613 imagenes de consulta (M=142, G=285, P=186)
+Pliegue 4:  613 imagenes de consulta (M=142, G=285, P=186)
+Pliegue 5:  613 imagenes de consulta (M=141, G=286, P=186)
+Usando la GoogLeNet de los autores (googlenet.mat, lgraph_1).
+Training on single CPU.
+Initializing input data normalization.
+|========================================================================================|
+|  Epoch  |  Iteration  |  Time Elapsed  |  Mini-batch  |  Mini-batch  |  Base Learning  |
+|         |             |   (hh:mm:ss)   |   Accuracy   |     Loss     |      Rate       |
+|========================================================================================|
+|       1 |           1 |       00:00:04 |       45.00% |       1.1235 |          0.0003 |
+|       1 |          50 |       00:02:43 |       75.00% |       0.9450 |          0.0003 |
+|       1 |         100 |       00:05:00 |      100.00% |       0.2033 |          0.0003 |
+|       2 |         150 |       00:07:21 |       90.00% |       0.3146 |          0.0003 |
+|       2 |         200 |       00:10:06 |       95.00% |       0.1269 |          0.0003 |
+|       3 |         250 |       00:12:28 |       90.00% |       0.1599 |          0.0003 |
+|       3 |         300 |       00:14:49 |      100.00% |       0.0003 |          0.0003 |
+|       3 |         350 |       00:17:49 |       95.00% |       0.1237 |          0.0003 |
+|       4 |         400 |       00:20:22 |       95.00% |       0.1874 |          0.0003 |
+|       4 |         450 |       00:22:41 |       95.00% |       0.2605 |          0.0003 |
+|       5 |         500 |       00:25:33 |      100.00% |       0.0017 |          0.0003 |
+|       5 |         550 |       00:27:53 |      100.00% |       0.0113 |          0.0003 |
+|       5 |         600 |       00:30:14 |      100.00% |       0.0094 |          0.0003 |
+|       6 |         650 |       00:32:33 |      100.00% |       0.0002 |          0.0003 |
+|       6 |         700 |       00:35:29 |      100.00% |       0.0018 |          0.0003 |
+|       7 |         750 |       00:37:51 |      100.00% |       0.0050 |          0.0003 |
+|       7 |         800 |       00:40:58 |      100.00% |       0.0003 |          0.0003 |
+|       7 |         850 |       00:43:50 |      100.00% |       0.0019 |          0.0003 |
+|       8 |         900 |       00:46:07 |      100.00% |       0.0643 |          0.0003 |
+|       8 |         950 |       00:49:37 |      100.00% |       0.0421 |          0.0003 |
+|       9 |        1000 |       00:53:56 |      100.00% |       0.0037 |          0.0003 |
+|       9 |        1050 |       00:58:15 |      100.00% |       0.0324 |          0.0003 |
+|      10 |        1100 |       01:02:34 |      100.00% |       0.0003 |          0.0003 |
+|      10 |        1150 |       01:05:15 |      100.00% |       0.0556 |          0.0003 |
+|      10 |        1200 |       01:07:30 |      100.00% |       0.0032 |          0.0003 |
+|      10 |        1220 |       01:08:30 |      100.00% |   3.2304e-05 |          0.0003 |
+|========================================================================================|
+Training finished: Max epochs completed.
+GoogLeNet entrenada en 68.7 min
+Exactitud de clasificacion de GoogLeNet en el pliegue 5: 98.04 %
+SNN main2:        {"capas":[400,200],"iter":200,"batch":50,"lr":0.0002,"margin":0.2,"gradDecay":0.9,"sqGradDecay":0.99}
+SNN mAP_retrival: {"capas":[400,100],"iter":800,"batch":50,"lr":0.0001,"margin":0.2,"gradDecay":0.9,"sqGradDecay":0.99}
+
+--- Pliegue 1: base 2452 imagenes, consultas 612 ---
+Pliegue 1 -> Prec@10 (SNN main2) = 99.53 %   mAP (SNN mAP_retrival) = 99.78 %
+
+--- Pliegue 2: base 2451 imagenes, consultas 613 ---
+Pliegue 2 -> Prec@10 (SNN main2) = 95.30 %   mAP (SNN mAP_retrival) = 99.72 %
+
+--- Pliegue 3: base 2451 imagenes, consultas 613 ---
+Pliegue 3 -> Prec@10 (SNN main2) = 99.61 %   mAP (SNN mAP_retrival) = 99.91 %
+
+--- Pliegue 4: base 2451 imagenes, consultas 613 ---
+Pliegue 4 -> Prec@10 (SNN main2) = 99.23 %   mAP (SNN mAP_retrival) = 99.84 %
+
+--- Pliegue 5: base 2451 imagenes, consultas 613 ---
+Pliegue 5 -> Prec@10 (SNN main2) = 97.16 %   mAP (SNN mAP_retrival) = 97.73 %
+
+Exactitud de GoogLeNet en el pliegue 5: 98.04 % (articulo: ~96 %)
+
+===== V1 - como los autores (Prec@10 de main2, mAP de mAP_retrival) =====
+Meningioma   mAP =  98.70 %   Prec@10 =  96.23 %
+Glioma       mAP =  99.55 %   Prec@10 =  98.36 %
+Pituitario   mAP =  99.70 %   Prec@10 =  99.34 %
+GLOBAL       mAP =  99.40 %   Prec@10 =  98.17 %
+Por pliegue  mAP:  99.78  99.72  99.91  99.84  97.73 
+Por pliegue  P@10:  99.53  95.30  99.61  99.23  97.16 
+Media +- DE entre pliegues: mAP = 99.40 +- 0.93   Prec@10 = 98.17 +- 1.89
+Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+
+===== V1 - ambas metricas con la SNN de main2 (400-200, 200 it) =====
+Meningioma   mAP =  93.56 %   Prec@10 =  96.23 %
+Glioma       mAP =  97.56 %   Prec@10 =  98.36 %
+Pituitario   mAP =  99.45 %   Prec@10 =  99.34 %
+GLOBAL       mAP =  97.21 %   Prec@10 =  98.17 %
+Por pliegue  mAP:  97.74  92.46  99.05  98.99  97.81 
+Por pliegue  P@10:  99.53  95.30  99.61  99.23  97.16 
+Media +- DE entre pliegues: mAP = 97.21 +- 2.73   Prec@10 = 98.17 +- 1.89
+Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+
+===== V1 - ambas metricas con la SNN de mAP_retrival (400-100, 800 it) =====
+Meningioma   mAP =  98.70 %   Prec@10 =  98.60 %
+Glioma       mAP =  99.55 %   Prec@10 =  99.42 %
+Pituitario   mAP =  99.70 %   Prec@10 =  99.51 %
+GLOBAL       mAP =  99.40 %   Prec@10 =  99.26 %
+Por pliegue  mAP:  99.78  99.72  99.91  99.84  97.73 
+Por pliegue  P@10:  99.87  99.74  99.97  99.90  96.80 
+Media +- DE entre pliegues: mAP = 99.40 +- 0.93   Prec@10 = 99.26 +- 1.37
+Articulo (Tabla 6): mAP 93.8 / 98.8 / 98.7 / 97.6   Prec@10 93.5 / 98.1 / 98.4 / 97.3
+
+Solo pliegue 5 (sin fuga): Prec@10 = 97.16 %   mAP = 97.73 %
+
+Tiempo total de esta corrida: 75.4 min (GoogLeNet: 68.7 min)
+Fila agregada a bitacora_experimentos.csv
+Todo guardado en: resultados\v1_imagen_semilla1_20261202_120103
